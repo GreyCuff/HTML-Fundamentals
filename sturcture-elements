@@ -1,4 +1,41 @@
-<body>
-    <p>Welcome to Skyroot Technologies.</p>
-    <p>We create innovative AI and digital solutions for the future.</p>
-</body>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interesting Facts</title>
+  </head>
+  <body>
+
+    <h1>🌍 Interesting Facts</h1>
+    <p>Welcome to a page full of surprising facts. Get ready to discover something new and exciting!</p>
+
+    <h2>🐙 Fact 1: The Incredible Octopus</h2>
+    <p>An octopus has three hearts, nine brains, and blue-colored blood. Two of its hearts send blood to the gills, and the third one moves blood through the rest of the body.</p>
+
+    <h3>How intelligent are octopuses?</h3>
+    <p>Octopuses are very clever creatures. They can solve puzzles, open containers, and even remember human faces. Many scientists believe they are among the smartest invertebrates on the planet.</p>
+
+    <h2>⚡ Fact 2: Lightning Strikes</h2>
+    <p>Lightning hits the Earth about 100 times every second. That adds up to nearly 8 million strikes each day.</p>
+
+    <h3>How hot can lightning get?</h3>
+    <p>A lightning bolt can reach around 30,000 Kelvin, which is hotter than the surface of the Sun.</p>
+
+    <h4>Can lightning hit the same place again?</h4>
+    <p>Yes, it can. Lightning often strikes the same spot more than once, especially tall objects like towers, buildings, and trees.</p>
+
+    <h2>🌊 Fact 3: The Deep Ocean</h2>
+    <p>Over 80% of the ocean has not been explored yet. Scientists think there are still millions of sea creatures living in the deep ocean that we have not found.</p>
+
+    <h3>How deep is the ocean?</h3>
+    <p>The deepest place on Earth is the Mariana Trench, which goes down about 11 kilometres. It is so deep that Mount Everest could fit inside it with space left over.</p>
+
+    <h5>Fun comparison</h5>
+    <p>If Mount Everest were placed at the bottom of the Mariana Trench, its top would still be more than 2 kilometres below the surface.</p>
+
+    <h6>Source</h6>
+    <p>Information taken from National Geographic and NOAA Ocean Exploration.</p>
+
+  </body>
+</html>
